@@ -134,17 +134,16 @@ Data access may be requested from the corresponding authors of the paper.
 
 ## Citation
 
-If you use this repository, please cite:
+If you use this repository, please cite the following article:
 
 ```bibtex
 @article{roozbeh2026ebf,
   title={The ability of machine learning models to predict the exclusive breastfeeding},
-  author={Roozbeh, Nasibeh and Saffari, Mozhgan and others},
+  author={Roozbeh, Nasibeh and Saffari, Mozhgan and Haghighat, Ali and Darsareh, Fatemeh and Mehrnoush, Vahid and Nami, Anna and Ghasemi, Zahra and Montazeri, Farideh and Taghavei, Elahe and Farhadnia, Sara},
   year={2026},
-  doi={10.21203/rs.3.rs-8506583/v1}
+  doi={10.21203/rs.3.rs-8506583/v1},
+  publisher={Research Square}
 }
-```
-
 ---
 
 ## License
