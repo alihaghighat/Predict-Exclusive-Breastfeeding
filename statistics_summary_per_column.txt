@@ -1,0 +1,126 @@
+
+ for Occupation (Houswife/Worker):
+                                  count unique        top freq
+Exclusive breast feeding (Yes/No)                             
+no                                  360      2  housewife  326
+yes                                 561      2  housewife  532
+--------------------------------------------------
+
+ for Maternity Leave :
+                                  count unique top freq
+Exclusive breast feeding (Yes/No)                      
+no                                  360      2  no  338
+yes                                 561      2  no  538
+--------------------------------------------------
+
+ for Previous Breastfeeding Experience :
+                                  count unique  top freq
+Exclusive breast feeding (Yes/No)                       
+no                                  360      2  no   238
+yes                                 561      2  yes  303
+--------------------------------------------------
+
+ for Home assistant :
+                                  count unique  top freq
+Exclusive breast feeding (Yes/No)                       
+no                                  360      2  yes  206
+yes                                 561      2  yes  346
+--------------------------------------------------
+
+ for Maternal Age at the time of Delivery :
+                                   count       mean       std   min   25%   50%   75%   max
+Exclusive breast feeding (Yes/No)                                                          
+no                                 360.0  30.436111  5.895688  15.0  26.0  30.0  35.0  45.0
+yes                                561.0  30.180036  5.991484  16.0  26.0  30.0  35.0  47.0
+--------------------------------------------------
+
+ for Education :
+                                  count unique                 top freq
+Exclusive breast feeding (Yes/No)                                      
+no                                  359      4  highschool-diploma  187
+yes                                 558      4  highschool-diploma  297
+--------------------------------------------------
+
+ for BMI:
+                                  count unique     top freq
+Exclusive breast feeding (Yes/No)                          
+no                                  360      5  normal  201
+yes                                 561      5  normal  297
+--------------------------------------------------
+
+ for Mode of Childbirth :
+                                  count unique  top freq
+Exclusive breast feeding (Yes/No)                       
+no                                  360      2   CS  211
+yes                                 561      2  NVD  317
+--------------------------------------------------
+
+ for Number of Child :
+                                  count unique   top freq
+Exclusive breast feeding (Yes/No)                        
+no                                  360      2  not   252
+yes                                 561      2  not   404
+--------------------------------------------------
+
+ for Gestational age :
+                                  count unique   top freq
+Exclusive breast feeding (Yes/No)                        
+no                                  360      2  term  289
+yes                                 561      2  term  491
+--------------------------------------------------
+
+ for Birth weight :
+                                  count unique             top freq
+Exclusive breast feeding (Yes/No)                                  
+no                                  360      2  more than 2500  304
+yes                                 561      2  more than 2500  496
+--------------------------------------------------
+
+ for Multiple Pregnancy:
+                                  count unique top freq
+Exclusive breast feeding (Yes/No)                      
+no                                  360      2  no  345
+yes                                 561      2  no  545
+--------------------------------------------------
+
+ for Chronic Medical Disease :
+                                  count unique  top freq
+Exclusive breast feeding (Yes/No)                       
+no                                  360      2  no   192
+yes                                 561      2  no   300
+--------------------------------------------------
+
+ for NICU Admission :
+                                  count unique top freq
+Exclusive breast feeding (Yes/No)                      
+no                                  360      2  no  281
+yes                                 561      2  no  435
+--------------------------------------------------
+
+ for Having Doula :
+                                  count unique top freq
+Exclusive breast feeding (Yes/No)                      
+no                                  360      2  no  308
+yes                                 561      2  no  492
+--------------------------------------------------
+
+ for Attending Birth and Breastfeeding Class :
+                                  count unique top freq
+Exclusive breast feeding (Yes/No)                      
+no                                  360      2  no  347
+yes                                 561      2  no  533
+--------------------------------------------------
+
+ for Skin to Skin Contact :
+                                  count unique               top freq
+Exclusive breast feeding (Yes/No)                                    
+no                                  360      3  less than 1 hour  198
+yes                                 561      3  less than 1 hour  293
+--------------------------------------------------
+
+ for Apgar Score:
+                                   count      mean       std       min  25%  50%  75%  max
+Exclusive breast feeding (Yes/No)                                                         
+no                                 360.0  0.890435  0.055154  0.142857  0.9  0.9  0.9  1.0
+yes                                561.0  0.890159  0.053719  0.285714  0.9  0.9  0.9  1.0
+--------------------------------------------------
